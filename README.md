@@ -2,6 +2,10 @@
 
 **Luiza Birck — Redes de Computadores**
 
+## Vídeo de demonstração
+
+[Abrir o vídeo de demonstração (1 min 48 s)](./Demonstracao_Redes_Luiza_Birck.mp4)
+
 ## Objetivo
 
 Implementei um simulador em Python para acompanhar a transmissão de uma mensagem digital do transmissor ao receptor. Testei Manchester e AMI bipolar com BPSK e QPSK, formando quatro combinações, e medi a taxa de erro de bits (BER) em diferentes níveis de SNR.
