@@ -1,0 +1,80 @@
+Testes de transmissao sem ruido
+Mensagem enviada: TESTE DE REDES
+Bits originais: 112
+
+Manchester + BPSK
+Mensagem recebida: TESTE DE REDES
+Bits na entrada do modulador: 224
+Simbolos transmitidos: 224
+Pares invalidos: 0
+Bits com erro: 0
+BER: 0.00%
+Bits uteis por simbolo: 0.50
+
+Manchester + QPSK
+Mensagem recebida: TESTE DE REDES
+Bits na entrada do modulador: 224
+Simbolos transmitidos: 112
+Pares invalidos: 0
+Bits com erro: 0
+BER: 0.00%
+Bits uteis por simbolo: 1.00
+
+AMI bipolar + BPSK
+Mensagem recebida: TESTE DE REDES
+Bits na entrada do modulador: 224
+Simbolos transmitidos: 224
+Pares invalidos: 0
+Bits com erro: 0
+BER: 0.00%
+Bits uteis por simbolo: 0.50
+
+AMI bipolar + QPSK
+Mensagem recebida: TESTE DE REDES
+Bits na entrada do modulador: 224
+Simbolos transmitidos: 112
+Pares invalidos: 0
+Bits com erro: 0
+BER: 0.00%
+Bits uteis por simbolo: 1.00
+
+Testes com AWGN: 200000 bits por combinacao e por SNR
+Semente aleatoria: 2026
+
+Manchester + BPSK
+SNR -4 dB | Erros  52730 | BER 0.263650
+SNR -2 dB | Erros  42589 | BER 0.212945
+SNR  0 dB | Erros  31989 | BER 0.159945
+SNR  2 dB | Erros  20775 | BER 0.103875
+SNR  4 dB | Erros  11167 | BER 0.055835
+SNR  6 dB | Erros   4563 | BER 0.022815
+SNR  8 dB | Erros   1262 | BER 0.006310
+
+Manchester + QPSK
+SNR -4 dB | Erros  53150 | BER 0.265750
+SNR -2 dB | Erros  42703 | BER 0.213515
+SNR  0 dB | Erros  32010 | BER 0.160050
+SNR  2 dB | Erros  20820 | BER 0.104100
+SNR  4 dB | Erros  11354 | BER 0.056770
+SNR  6 dB | Erros   4544 | BER 0.022720
+SNR  8 dB | Erros   1260 | BER 0.006300
+
+AMI bipolar + BPSK
+SNR -4 dB | Erros  52840 | BER 0.264200
+SNR -2 dB | Erros  42688 | BER 0.213440
+SNR  0 dB | Erros  31713 | BER 0.158565
+SNR  2 dB | Erros  20571 | BER 0.102855
+SNR  4 dB | Erros  11420 | BER 0.057100
+SNR  6 dB | Erros   4702 | BER 0.023510
+SNR  8 dB | Erros   1273 | BER 0.006365
+
+AMI bipolar + QPSK
+SNR -4 dB | Erros  52664 | BER 0.263320
+SNR -2 dB | Erros  42674 | BER 0.213370
+SNR  0 dB | Erros  31466 | BER 0.157330
+SNR  2 dB | Erros  20837 | BER 0.104185
+SNR  4 dB | Erros  11353 | BER 0.056765
+SNR  6 dB | Erros   4695 | BER 0.023475
+SNR  8 dB | Erros   1186 | BER 0.005930
+
+Arquivos gerados: resultados_ber.csv e grafico_ber.png

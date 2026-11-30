@@ -1,0 +1,39 @@
+Testes de transmissao sem ruido
+Mensagem enviada: TESTE DE REDES
+Bits originais: 112
+
+Manchester + BPSK
+Mensagem recebida: TESTE DE REDES
+Bits na entrada do modulador: 224
+Simbolos transmitidos: 224
+Pares invalidos: 0
+Bits com erro: 0
+BER: 0.00%
+Bits uteis por simbolo: 0.50
+
+Manchester + QPSK
+Mensagem recebida: TESTE DE REDES
+Bits na entrada do modulador: 224
+Simbolos transmitidos: 112
+Pares invalidos: 0
+Bits com erro: 0
+BER: 0.00%
+Bits uteis por simbolo: 1.00
+
+AMI bipolar + BPSK
+Mensagem recebida: TESTE DE REDES
+Bits na entrada do modulador: 224
+Simbolos transmitidos: 224
+Pares invalidos: 0
+Bits com erro: 0
+BER: 0.00%
+Bits uteis por simbolo: 0.50
+
+AMI bipolar + QPSK
+Mensagem recebida: TESTE DE REDES
+Bits na entrada do modulador: 224
+Simbolos transmitidos: 112
+Pares invalidos: 0
+Bits com erro: 0
+BER: 0.00%
+Bits uteis por simbolo: 1.00
