@@ -4,7 +4,7 @@
 
 ## Vídeo de demonstração
 
-[Abrir o vídeo de demonstração (1 min 48 s)](./Demonstracao_Redes_Luiza_Birck.mp4)
+[Abrir o vídeo de demonstração (1 min 48 s)](./Demonstração%20GB%20Redes.mp4)
 
 ## Objetivo
 
